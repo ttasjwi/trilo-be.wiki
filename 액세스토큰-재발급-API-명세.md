@@ -1,1 +1,1 @@
-액세스토큰 재발급 API 명세
+![image](https://github.com/user-attachments/assets/fdf528b0-ba23-4f9b-8265-0a1e2228c03d)
