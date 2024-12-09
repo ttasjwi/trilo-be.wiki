@@ -1,1 +1,1 @@
-리프레시토큰 상태 조회 API 명세
+![image](https://github.com/user-attachments/assets/fa3fdad5-fa71-473a-9d71-e41f05625832)
