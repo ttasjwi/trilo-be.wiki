@@ -1,3 +1,4 @@
+
 ## 📜 API 명세
 
 - 인증/인가
@@ -19,6 +20,9 @@
     - [여행 삭제](https://github.com/ttasjwi/trilo-be/wiki/%EC%97%AC%ED%96%89-%EC%82%AD%EC%A0%9C-API-%EB%AA%85%EC%84%B8)
     - [여행 조회](https://github.com/ttasjwi/trilo-be/wiki/%EC%97%AC%ED%96%89-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8)
     - [사용자 여행 목록 조회](https://github.com/ttasjwi/trilo-be/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%97%AC%ED%96%89-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8)
+    - [여행 날짜 색상 수정](https://github.com/ttasjwi/trilo-be/wiki/%EC%97%AC%ED%96%89-%EB%82%A0%EC%A7%9C-%EC%83%89%EC%83%81-%EC%88%98%EC%A0%95-API-%EB%AA%85%EC%84%B8)
+    - [여행 날짜 단건 조회](https://github.com/ttasjwi/trilo-be/wiki/%EC%97%AC%ED%96%89-%EB%82%A0%EC%A7%9C-%EB%8B%A8%EA%B1%B4-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8)
+    - [여행 날짜 목록 조회](https://github.com/ttasjwi/trilo-be/wiki/%EC%97%AC%ED%96%89-%EB%82%A0%EC%A7%9C-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8)
     - [일정 생성](https://github.com/ttasjwi/trilo-be/wiki/%EC%9D%BC%EC%A0%95-%EC%83%9D%EC%84%B1-API-%EB%AA%85%EC%84%B8)
     - [일정 수정](https://github.com/ttasjwi/trilo-be/wiki/%EC%9D%BC%EC%A0%95-%EC%88%98%EC%A0%95-API-%EB%AA%85%EC%84%B8)
     - [일정 이동](https://github.com/ttasjwi/trilo-be/wiki/%EC%9D%BC%EC%A0%95-%EC%9D%B4%EB%8F%99-API-%EB%AA%85%EC%84%B8)
@@ -26,3 +30,4 @@
     - [일정 단건 조회](https://github.com/ttasjwi/trilo-be/wiki/%EC%9D%BC%EC%A0%95-%EB%8B%A8%EA%B1%B4-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8)
     - [일정 전체 목록 조회](https://github.com/ttasjwi/trilo-be/wiki/%EC%9D%BC%EC%A0%95-%EC%A0%84%EC%B2%B4-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8)
     - [일정 임시보관함 조회](https://github.com/ttasjwi/trilo-be/wiki/%EC%9D%BC%EC%A0%95-%EC%9E%84%EC%8B%9C%EB%B3%B4%EA%B4%80%ED%95%A8-%EC%A1%B0%ED%9A%8C-API-%EB%AA%85%EC%84%B8)
+
