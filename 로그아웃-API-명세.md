@@ -1,1 +1,1 @@
-로그아웃 API 명세
+![image](https://github.com/user-attachments/assets/7e3da648-5e63-41ea-afe4-3832681f60f2)
