@@ -1,1 +1,1 @@
-회원 탈퇴 API 명세
+![image](https://github.com/user-attachments/assets/8731855e-069b-44cc-84c0-a0a35c31ea60)
